@@ -1,4 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "node scripts/vercel-resolve-paths.cjs"
+  "buildCommand": "node scripts/vercel-resolve-paths.cjs",
+  "functions": {
+    "src/main.ts": {
+      "includeFiles": "node_modules/swagger-ui-dist/**"
+    }
+  }
 }
